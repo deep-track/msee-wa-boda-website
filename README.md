@@ -34,4 +34,4 @@ Then open http://localhost:8090.
 7. **Photo.** `assets/rider-nairobi.*` is a Pexels stock photo (photo 30661400 by MC G'Zay, Pexels License, credit not required). Number plates and a phone number on the helmet are blurred, but the TIGER boxes are a real brand. Replace it with a photo of your own rider.
 8. **Terms page.** The footer "Terms" link goes nowhere yet.
 9. **Search engines.** Remove `<meta name="robots" content="noindex">` from all four pages when the site goes live.
-10. **Hosting.** Host on AWS (for example S3 + CloudFront with HTTPS). Not Vercel or Render.
+10. **Hosting.** Temporarily on Vercel at https://msee-wa-boda-website.vercel.app (project msee-wa-boda-website, Deeptrack team; redeploy with `vercel deploy --prod` from this folder). Move to AWS (for example S3 + CloudFront with HTTPS) for the real launch.
