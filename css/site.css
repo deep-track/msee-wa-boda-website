@@ -1,4 +1,4 @@
-/* Msee wa Boda — shared styles. Matches the Figma design (black, sky blue, cream). */
+/* Msee wa Boda — shared styles. Matches the Figma design (black, plate yellow, cream). */
 
 @font-face {
   font-family: "Plus Jakarta Sans";
@@ -17,8 +17,8 @@
 :root {
   --black: #0a0a0a;
   --card-dark: #171717;
-  --sky: #38bdf8;
-  --sky-dark: #0ea5e9;
+  --sky: #ffc93c;
+  --sky-dark: #e6a800;
   --cream: #fbf6ea;
   --white: #ffffff;
   --muted: #5c5c5c;
@@ -84,7 +84,7 @@ h1, h2, h3, p { margin: 0; }
 .btn svg { width: 22px; height: 22px; flex: none; }
 .btn:hover { transform: translateY(-1px); }
 .btn--sky { background: var(--sky); color: var(--black); }
-.btn--sky:hover { background: #5ccaf9; }
+.btn--sky:hover { background: #ffd666; }
 .btn--dark { background: var(--black); color: var(--white); }
 .btn--dark:hover { background: #262626; }
 .btn--small { padding: 11px 20px; border-radius: 999px; font-size: 15px; }
